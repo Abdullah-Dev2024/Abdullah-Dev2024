@@ -2,7 +2,7 @@
 
 <img src="./assets/profile-banner.svg" alt="Abdullah — Learning Today, Building Tomorrow" width="100%" />
 
-### 👋 Namaste! I'm Abdullah
+### 👋 Assalamualikum! I'm Abdullah
 
 **AI Enthusiast · Student · Aspiring Developer**
 
