@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Abdullah — Learning Today, Building Tomorrow</title>
+<desc id="desc">A creative light-themed developer banner with abstract blue and violet shapes, a laptop illustration, and technology-inspired details.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fbff"/><stop offset=".55" stop-color="#eef4ff"/><stop offset="1" stop-color="#f7f0ff"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#64748b" flood-opacity=".16"/></filter>
+</defs>
+<rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+<circle cx="1070" cy="54" r="130" fill="#dbeafe" opacity=".65"/><circle cx="1120" cy="300" r="110" fill="#ede9fe" opacity=".8"/>
+<path d="M0 285 C180 220 280 360 470 300 S760 235 930 300 S1100 350 1200 270 V360 H0Z" fill="#e0eaff" opacity=".75"/>
+<g opacity=".55" fill="none" stroke="#93c5fd" stroke-width="2"><path d="M820 72h110v58H820z"/><path d="M845 58v14m55-14v14M845 130v14m55-14v14"/><path d="M980 170h90m-45-45v90"/></g>
+<g transform="translate(790 86)" filter="url(#shadow)">
+  <rect x="0" y="0" width="270" height="172" rx="16" fill="#fff" stroke="#dbeafe" stroke-width="3"/>
+  <rect x="14" y="14" width="242" height="140" rx="9" fill="#172554"/>
+  <circle cx="28" cy="28" r="4" fill="#fda4af"/><circle cx="42" cy="28" r="4" fill="#fcd34d"/><circle cx="56" cy="28" r="4" fill="#86efac"/>
+  <path d="M48 72l-18 17 18 17M78 72l18 17-18 17M132 67l-18 44" fill="none" stroke="#93c5fd" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="0" y="172" width="270" height="13" rx="6" fill="#94a3b8"/><path d="M-22 185h314l-18 15H-4z" fill="#cbd5e1"/>
+</g>
+<g fill="#2563eb"><circle cx="750" cy="82" r="8"/><circle cx="1090" cy="220" r="6"/><circle cx="730" cy="278" r="5"/></g>
+<g fill="#8b5cf6"><circle cx="1135" cy="112" r="9"/><circle cx="760" cy="310" r="7"/></g>
+<text x="78" y="112" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="4" fill="#64748b">HELLO, WORLD! I'M</text>
+<text x="74" y="190" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="68" font-weight="800" fill="#172554">Abdullah<span fill="#2563eb">.</span></text>
+<text x="80" y="235" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="600" fill="#334155">AI Enthusiast · Student · Aspiring Developer</text>
+<rect x="80" y="270" width="340" height="42" rx="21" fill="url(#accent)"/>
+<text x="250" y="297" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#fff">LEARNING TODAY, BUILDING TOMORROW</text>
+</svg>
