@@ -2,16 +2,14 @@
 
 <img src="./assets/profile-banner.svg" alt="Abdullah — Learning Today, Building Tomorrow" width="100%" />
 
-<br/>
-
-### 👋 Hey there, I'm Abdullah!
+### 👋 Namaste! I'm Abdullah
 
 **AI Enthusiast · Student · Aspiring Developer**
 
 *Learning today, building tomorrow — one project at a time.*
 
 [![GitHub followers](https://img.shields.io/github/followers/Abdullah-Dev2024?style=for-the-badge&logo=github&label=Followers&color=2563eb)](https://github.com/Abdullah-Dev2024)
-[![Profile views](https://komarev.com/ghpvc/?username=Abdullah-Dev2024&style=for-the-badge&color=8b5cf6&label=PROFILE+VIEWS)](https://github.com/Abdullah-Dev2024)
+[![Profile views](https://komarev.com/ghpvc/?username=Abdullah-Dev2024&style=for-the-badge&color=475569&label=PROFILE+VIEWS)](https://github.com/Abdullah-Dev2024)
 
 </div>
 
@@ -19,18 +17,20 @@
 
 ## 🌱 About Me
 
-- 🎓 I'm a student exploring the world of technology.
-- 🤖 I'm especially curious about **Artificial Intelligence** and how people can use it to build useful things.
-- 🐍 I'm learning **Python** and strengthening my programming foundations.
-- 🌐 I'm also exploring web development and creative ways to bring ideas to life.
-- 🧩 I enjoy experimenting, solving problems, and learning by building.
-- 🎯 My goal: become a thoughtful developer who creates technology that is genuinely useful.
+<div align="center">
+<img src="./assets/about-illustration.svg" width="340" alt="Developer working at a computer" />
+</div>
 
-> I don't need to know everything today. I just need to keep learning and keep building.
+- 🎓 I'm a student exploring technology and programming.
+- 🤖 Interested in Artificial Intelligence and practical AI tools.
+- 🐍 Learning Python and strengthening my programming fundamentals.
+- 🌐 Exploring web development with HTML, CSS and JavaScript.
+- 🧩 I learn by experimenting, solving problems and building small projects.
+- 🎯 My long-term goal is to create useful technology and become a thoughtful developer.
 
-## 🧰 Technologies & Tools
+> “I don't need to know everything today. I just need to keep learning and keep building.”
 
-*The tools I'm learning and exploring on my development journey.*
+## 🧰 Languages & Tools I'm Learning
 
 <div align="center">
 
@@ -38,49 +38,63 @@
 
 </div>
 
-## 🚀 What I'm Exploring
-
-| Area | Current focus |
-|---|---|
-| 🐍 Programming | Python fundamentals and problem-solving |
-| 🌐 Web | HTML, CSS, JavaScript and responsive design |
-| 🤖 AI | Understanding AI tools, concepts and practical applications |
-| 🛠️ Building | Small experiments and personal projects |
-
-## 📌 Featured Work
-
-Take a look through my repositories to see what I'm learning and building:
+## 💻 Areas I'm Exploring
 
 <div align="center">
 
-[![Repositories](https://img.shields.io/badge/Explore_My_Repositories-2563eb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abdullah-Dev2024?tab=repositories)
+![Python](https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Web Development](https://img.shields.io/badge/Web_Development-Exploring-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-Exploring-6D5DFB?style=for-the-badge&logo=openai&logoColor=white)
 
 </div>
 
-## 📊 GitHub Snapshot
+| Focus | What I'm working on |
+|---|---|
+| 🐍 Python | Fundamentals, logic and problem-solving |
+| 🌐 Web Development | HTML, CSS, JavaScript and responsive layouts |
+| 🤖 AI | AI concepts, tools and useful applications |
+| 🛠️ Projects | Small experiments and personal builds |
+
+## 🚀 Featured Projects
+
+I use my repositories to document real experiments and projects. Explore my work:
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Abdullah-Dev2024&show_icons=true&hide_border=true&title_color=2563eb&icon_color=8b5cf6&text_color=475569&bg_color=ffffff" alt="Abdullah's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullah-Dev2024&layout=compact&hide_border=true&title_color=2563eb&text_color=475569&bg_color=ffffff" alt="Most used languages" />
+[![Repositories](https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/Abdullah-Dev2024?tab=repositories)
+
+</div>
+
+**Pin your best 4–6 repositories** in the profile's “Pinned” section so visitors can quickly find your strongest work.
+
+## 📊 GitHub Overview
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Abdullah-Dev2024&show_icons=true&hide_border=true&title_color=2563eb&icon_color=475569&text_color=334155&bg_color=ffffff" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullah-Dev2024&layout=compact&hide_border=true&title_color=2563eb&text_color=334155&bg_color=ffffff" alt="Top languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Abdullah-Dev2024&hide_border=true&background=FFFFFF&ring=2563EB&fire=8B5CF6&currStreakLabel=2563EB&sideLabels=475569&dates=64748B" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=Abdullah-Dev2024&hide_border=true&background=FFFFFF&ring=2563EB&fire=475569&currStreakLabel=2563EB&sideLabels=475569&dates=64748B" alt="Contribution streak" />
 
 </div>
 
-## 🤝 Let's Connect
+## 🤝 Connect With Me
 
-I'm always open to learning, sharing ideas, and connecting with fellow learners and builders.
+I'm happy to connect with fellow learners, exchange ideas and learn together.
 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Abdullah--Dev2024-181717?style=for-the-badge&logo=github)](https://github.com/Abdullah-Dev2024)
 
-<br/>
+</div>
 
-**Thanks for visiting! Have a great day. ✨**
+<div align="center">
+
+<img src="./assets/footer-landscape.svg" width="100%" alt="Keep learning and keep building" />
+
+**Thanks for visiting my profile! ✨**
 
 *Learning • Creating • Improving*
 
