@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520" role="img" aria-labelledby="t d">
+<title id="t">Abdullah's learning map</title><desc id="d">A conceptual radar showing areas of learning interest, not measured proficiency.</desc>
+<rect width="720" height="520" rx="18" fill="#0b0e15" stroke="#3a4652" stroke-width="2"/>
+<text x="34" y="48" fill="#42dfc3" font-family="Arial,sans-serif" font-size="23" font-weight="700">LEARNING RADAR</text>
+<text x="34" y="77" fill="#9aa6b2" font-family="Arial,sans-serif" font-size="14">Areas I'm exploring · not a skill rating</text>
+<g transform="translate(355 290)" fill="none" stroke="#3b4652" stroke-width="2">
+ <polygon points="0,-160 152,-49 94,130 -94,130 -152,-49"/>
+ <polygon points="0,-120 114,-37 70,98 -70,98 -114,-37"/>
+ <polygon points="0,-80 76,-25 47,65 -47,65 -76,-25"/>
+ <polygon points="0,-40 38,-12 24,32 -24,32 -38,-12"/>
+ <path d="M0 0V-160M0 0 152-49M0 0 94 130M0 0-94 130M0 0-152-49"/>
+</g>
+<polygon points="355,130 495,245 440,405 270,405 215,245" fill="#00d7b6" fill-opacity=".22" stroke="#35e8c7" stroke-width="4"/>
+<g fill="#e5edf1" font-family="Arial,sans-serif" font-size="18" font-weight="600">
+ <text x="355" y="108" text-anchor="middle">Python</text>
+ <text x="520" y="250">Web Development</text>
+ <text x="458" y="435">AI</text>
+ <text x="252" y="435" text-anchor="end">Problem Solving</text>
+ <text x="184" y="250" text-anchor="end">Tools &amp; Git</text>
+</g>
+<g fill="#42e5c7"><circle cx="355" cy="130" r="7"/><circle cx="495" cy="245" r="7"/><circle cx="440" cy="405" r="7"/><circle cx="270" cy="405" r="7"/><circle cx="215" cy="245" r="7"/></g>
+<text x="355" y="490" text-anchor="middle" fill="#7e8b98" font-family="Arial,sans-serif" font-size="13">A map of curiosity — progress comes through practice.</text>
+</svg>
