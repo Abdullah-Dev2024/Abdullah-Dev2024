@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="t d">
+<title id="t">Keep learning, keep building</title><desc id="d">An original abstract cyber illustration with glowing teal circuitry and a central digital core.</desc>
+<defs>
+ <linearGradient id="b" x2="0" y2="1"><stop stop-color="#07121a"/><stop offset="1" stop-color="#020609"/></linearGradient>
+ <radialGradient id="c"><stop stop-color="#46ffe0" stop-opacity=".75"/><stop offset=".4" stop-color="#00cbb6" stop-opacity=".22"/><stop offset="1" stop-color="#00cbb6" stop-opacity="0"/></radialGradient>
+ <filter id="g"><feGaussianBlur stdDeviation="8"/></filter>
+ <pattern id="p" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#4fffe0" opacity=".25"/></pattern>
+</defs>
+<rect width="1200" height="430" rx="18" fill="url(#b)"/><rect width="1200" height="430" rx="18" fill="url(#p)"/>
+<ellipse cx="600" cy="240" rx="360" ry="180" fill="url(#c)"/>
+<g fill="none" stroke="#22e8d0" stroke-width="3" opacity=".8">
+ <path d="M0 290C170 260 170 130 350 190S490 310 600 210 820 110 930 180 1050 260 1200 190"/>
+ <path d="M0 340C180 300 230 190 365 230S500 350 600 260 820 160 950 220 1100 300 1200 245" opacity=".5"/>
+ <path d="M170 0 300 120 390 100 490 190M1030 0 920 115 830 100 710 190" opacity=".45"/>
+</g>
+<g filter="url(#g)" stroke="#00f5db" stroke-width="12" fill="none" opacity=".65"><path d="M450 230Q600 95 750 230Q600 360 450 230Z"/><path d="M510 215 600 145 690 215 600 290Z"/></g>
+<g stroke="#55ffe5" stroke-width="3" fill="#0b2b31">
+ <path d="M455 235 520 175 590 210 600 295 530 315Z"/><path d="M745 235 680 175 610 210 600 295 670 315Z"/>
+ <path d="M520 175 560 130 600 145 640 130 680 175" fill="none"/>
+</g>
+<circle cx="600" cy="220" r="72" fill="#04232a" stroke="#4bffe1" stroke-width="3"/>
+<circle cx="600" cy="220" r="54" fill="none" stroke="#26d9c5" stroke-dasharray="5 8" stroke-width="2"/>
+<text x="600" y="235" text-anchor="middle" fill="#69ffe9" font-family="monospace" font-size="43" font-weight="700">A//</text>
+<g fill="#5dffe8"><circle cx="260" cy="150" r="5"/><circle cx="340" cy="320" r="4"/><circle cx="865" cy="140" r="5"/><circle cx="950" cy="315" r="4"/></g>
+<text x="600" y="390" text-anchor="middle" fill="#b8fff5" font-family="monospace" font-size="20" letter-spacing="5">LEARN  ·  BUILD  ·  EVOLVE</text>
+<rect x="2" y="2" width="1196" height="426" rx="16" fill="none" stroke="#52717a" stroke-opacity=".65" stroke-width="2"/>
+</svg>
