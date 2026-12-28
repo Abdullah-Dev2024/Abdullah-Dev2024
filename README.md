@@ -108,9 +108,7 @@
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/md_abdullah.77396/)
 [![Threads](https://img.shields.io/badge/THREADS-000000?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.net/@md_abdullah.77396)
 
-[![WhatsApp](https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/mdabdullah77396?s=t)
 [![Telegram](https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/mdabdullah77396)
-[![Email](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:learnerboy77396@gmail.com)
 
 </div>
 
